@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="landing" id="landing">
+        <div class="balloon red"></div>
+        <div class="balloon blue"></div>
+        <div class="balloon yellow"></div>
+        <div class="balloon purple"></div>
+        
+        <h1>Happy Birthday Khushi! 🎉</h1>
+        <p class="subtitle">Let's celebrate your special day! ✨</p>
+        <button class="start-btn" onclick="startCelebration()">Start Celebration! 🎂</button>
+    </div>
+
+    <div class="section birthday-card" id="cardSection">
+        <div class="container">
+            <div class="card">
+                <div class="card-image">👑</div>
+                <h2>Another Year of Amazing You!</h2>
+                <p>Today is all about celebrating the incredible, beautiful, and amazing person you are! May this new year of your life be filled with endless happiness, love, laughter, and all the magical moments that make you sparkle. You deserve every wonderful thing life has to offer, beautiful soul! Here's to making more precious memories and dreams coming true! 💖✨</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section game-section" id="gameSection">
+        <div class="container">
+            <h2 class="game-title">Pop the Birthday Balloons! 🎈</h2>
+            <div class="game-container">
+                <p class="score">Score: <span id="score">0</span>/12</p>
+                <div class="balloon-game" id="balloonGame">
+                    </div>
+                <p style="color: white; margin-top: 20px;">Click the balloons to pop them and reveal birthday messages!</p>
+            </div>
+        </div>
+    </div>
+
+<div class="section gallery-section" id="gallerysection">
+  <div class="container">
+    <h2 class="gallery-title">📸 Memory Lane ✉️</h2>
+
+    <div class="gallery-container">
+      <div class="gallery-slide active">
+        <div class="gallery-image">
+          <img src="images/fun-times.jpg" alt="Fun Times">
+        </div>
+      </div>
+
+      <div class="gallery-slide">
+        <div class="gallery-image">
+          <img src="images/sweet-moments.jpg" alt="Sweet Moments">
+        </div>
+      </div>
+
+      <div class="gallery-slide">
+        <div class="gallery-image">
+          <img src="images/celebrations.jpg" alt="Celebrations">
+        </div>
+      </div>
+
+      <div class="gallery-slide">
+        <div class="gallery-image">
+          <img src="images/memories.jpg" alt="Memories">
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation buttons -->
+    <div class="gallery-nav">
+      <button class="gallery-btn" onclick="changeSlide(-1)">⬅ Previous</button>
+      <button class="gallery-btn" onclick="changeSlide(1)">Next ➡</button>
+    </div>
+  </div>
+</div>
+
+
+    <div class="section final-section" id="finalSection">
+        <h2 class="wish-title">Make a Wish! 🌟</h2>
+        <p style="color: white; font-size: 1.3rem; margin-bottom: 30px; max-width: 600px;">
+            Close your eyes, make a wish, and click the button below to see the magic happen! ✨
+        </p>
+        <button class="wish-btn" onclick="makeWish()">🎂 Make a Wish ✨</button>
+    </div>
+
+    <div class="nav">
+        <button class="nav-btn" onclick="showSection('cardSection')">Card</button>
+        <button class="nav-btn" onclick="showSection('gameSection')">Game</button>
+        <button class="nav-btn" onclick="showSection('gallerySection')">Gallery</button>
+        <button class="nav-btn" onclick="showSection('finalSection')">Wish</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
