@@ -26,12 +26,12 @@ function initializeGame() {
     gameContainer.innerHTML = '';
     const colors = ['red', 'blue', 'yellow', 'purple', 'green'];
     const messages = [
-        '🎉 Happy Birthday bhabhi!',
+        '🎉 Happy Birthday!',
         '🎂 Make it count!',
         '✨ You\'re amazing!',
         '🎈 Celebrate big!',
         '🌟 Shine bright!',
-        '💖 You\'re loved by aryan!',
+        '💖 You\'re loved!',
         '🎊 Party time!',
         '🎁 Special day!',
         '🌈 Stay colorful!',
@@ -215,4 +215,5 @@ setInterval(() => {
 document.addEventListener('DOMContentLoaded', () => {
     // Add some initial floating elements
     setTimeout(createConfetti, 1000);
+
 });
